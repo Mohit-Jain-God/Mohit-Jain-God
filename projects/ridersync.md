@@ -2,11 +2,26 @@
 
 ![RiderSync project schematic](../assets/ridersync.svg)
 
-**A real-time group ride coordination and navigation application.**
+**A real-time group ride coordination MVP for motorcyclists.**
 
-RiderSync addresses a familiar problem for riders traveling together: keeping track of the group, staying on the same route, and communicating when someone needs help.
+## The problem
 
-[**Explore the Rider-Sync repository →**](https://github.com/Mohit-Jain-God/Rider-Sync)
+A group can split when riders travel at different speeds, take a wrong turn, stop unexpectedly or lose mobile signal. A conventional individual navigation app does not necessarily provide the leader with the group's positions, reported speeds or incident location.
+
+RiderSync brings shared navigation, live telemetry and group safety-related communication into one mobile experience.
+
+## The intended rider experience
+
+- The leader creates a ride with a shared route and agreed group speed threshold.
+- Riders join with an invite code and receive the common ride plan.
+- During the ride, the leader monitors live rider locations and speeds; a detected speed-rule violation broadcasts a group alert, including to the leader. The current MVP applies a 20% tolerance.
+- Any rider who needs help can manually trigger SOS; their reported GPS location and identity are broadcast to connected ride members.
+- Hazard reports, shared route updates and group chat support coordination.
+- Reconnect handling and background GPS recovery target intermittent mobile connectivity.
+
+This is an MVP, not an automatic crash-detection service, an emergency dispatch platform, or a commercially validated product. An SOS requires a manual action, a usable position and connectivity.
+
+[**Explore the Rider-Sync repository →**](https://github.com/Mohit-Jain-God/Rider-Sync) · [Architecture deep dive](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
 
 > The visual above is a project illustration, not an app screenshot.
 
