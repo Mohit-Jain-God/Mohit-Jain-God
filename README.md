@@ -24,11 +24,11 @@
 
 A shared navigation and safety system for motorcycle groups, with live rider locations, event-driven safety alerts, smooth map interpolation and background telemetry.
 
-**What I engineered:** STOMP WebSocket broadcasts, Redis deduplication, GPS filtering, route coordination, and SOS alerts.
+**Engineering highlights:** fan-out-first STOMP telemetry, independent rider navigation, Redis-backed downsampling, offline GPS replay and asynchronous safety alerts.
 
 `React Native` `Spring Boot` `PostgreSQL` `Redis` `Mapbox`
 
-**[View source code →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Engineering case study](projects/ridersync.md)
+**[View source code →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Architecture deep dive](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
 
 <sub>Real-time mobile systems · flagship project</sub>
 
