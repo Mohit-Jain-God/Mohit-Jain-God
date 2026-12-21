@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Mohit Prakash Jain</title><desc id="desc">AI engineering, data analytics and backend development</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111e"/><stop offset="1" stop-color="#18253d"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#456079" stroke-opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/><rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+<circle cx="1053" cy="146" r="105" fill="#15293e" stroke="#435e78"/><circle cx="1053" cy="146" r="78" fill="none" stroke="#5962a6" stroke-dasharray="4 9"/>
+<path d="M1053 40 1145 93 1145 199 1053 252 961 199 961 93Z" stroke="url(#glow)" fill="none" stroke-width="2"/>
+<path d="M961 93 1053 146 1145 93M1053 146V252M961 199 1053 146 1145 199" stroke="#8aa7cd" stroke-opacity=".6" fill="none"/>
+<g fill="#7dd3fc"><circle cx="1053" cy="40" r="5"/><circle cx="1145" cy="93" r="5"/><circle cx="1145" cy="199" r="5"/><circle cx="1053" cy="252" r="5"/><circle cx="961" cy="199" r="5"/><circle cx="961" cy="93" r="5"/></g>
+<circle cx="1053" cy="146" r="39" fill="#131e30" stroke="#7dd3fc" stroke-width="2"/>
+<text x="1053" y="158" text-anchor="middle" fill="#e8f0ff" font-family="monospace" font-size="32" font-weight="700">MJ</text>
+<rect x="62" y="50" width="70" height="5" rx="2.5" fill="url(#glow)"/>
+<text x="62" y="98" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="4">DEVELOPER PORTFOLIO</text>
+<text x="60" y="172" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="60" font-weight="bold">Mohit Prakash Jain</text>
+<text x="62" y="216" fill="#bacce6" font-family="Arial,sans-serif" font-size="26">AI Engineering · Data Analytics · Backend Development</text>
+<text x="62" y="270" fill="#9bd9f8" font-family="Arial,sans-serif" font-size="19">MCA @ VESIT  |  Mumbai, India</text>
+<rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#314963"/>
+</svg>
