@@ -22,7 +22,7 @@
 
 ### [RiderSync — Real-time ride coordination](https://github.com/Mohit-Jain-God/Rider-Sync)
 
-A shared navigation and safety system for motorcycle groups, with live rider locations, event-driven safety alerts, smooth map interpolation and background telemetry.
+A group-riding MVP for motorcycle riders who lose track of their pack, miss turns or need help on the road. The leader can monitor rider locations and speeds; threshold alerts, manual SOS location sharing and hazard reports help the group coordinate.
 
 **Engineering highlights:** fan-out-first STOMP telemetry, independent rider navigation, Redis-backed downsampling, offline GPS replay and asynchronous safety alerts.
 
@@ -30,7 +30,7 @@ A shared navigation and safety system for motorcycle groups, with live rider loc
 
 **[View source code →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Architecture deep dive](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
 
-<sub>Real-time mobile systems · flagship project</sub>
+<sub>Group ride coordination · Real-time engineering MVP</sub>
 
 </td>
 <td width="50%" valign="top">
