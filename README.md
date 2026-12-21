@@ -37,7 +37,7 @@ A group-riding MVP for motorcycle riders who lose track of their pack, miss turn
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img src="assets/football-scouting.svg" alt="Football AI Scouting Engine — machine learning and data analytics" width="100%"></a>
+<a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img src="https://raw.githubusercontent.com/Mohit-Jain-God/Football-Ai-Scouting-System/main/docs/screenshots/01-recruitment-board.jpg" alt="Scoutboard live recruitment dashboard — Barcelona 2023/24 example" width="100%"></a>
 
 ### [Football AI Scouting Engine](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)
 
