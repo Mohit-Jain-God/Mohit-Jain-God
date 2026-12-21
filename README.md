@@ -18,9 +18,9 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="projects/ridersync.md"><img src="assets/ridersync.svg" alt="RiderSync — real-time group ride coordination" width="100%"></a>
+<a href="https://github.com/Mohit-Jain-God/Rider-Sync"><img src="assets/ridersync.svg" alt="RiderSync — real-time group ride coordination" width="100%"></a>
 
-### [RiderSync — Real-time ride coordination](projects/ridersync.md)
+### [RiderSync — Real-time ride coordination](https://github.com/Mohit-Jain-God/Rider-Sync)
 
 A shared navigation and safety system for motorcycle groups, with live rider locations, event-driven safety alerts, smooth map interpolation and background telemetry.
 
@@ -28,9 +28,9 @@ A shared navigation and safety system for motorcycle groups, with live rider loc
 
 `React Native` `Spring Boot` `PostgreSQL` `Redis` `Mapbox`
 
-**[Explore the engineering case study →](projects/ridersync.md)**
+**[View source code →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Engineering case study](projects/ridersync.md)
 
-<sub>Public case study; source repository currently private.</sub>
+<sub>Real-time mobile systems · flagship project</sub>
 
 </td>
 <td width="50%" valign="top">
