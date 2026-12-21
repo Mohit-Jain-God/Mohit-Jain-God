@@ -10,6 +10,8 @@
 
 **MCA @ VESIT (2025–27) · Mumbai, India · Open to internships and full-time roles**
 
+![Profile views](https://komarev.com/ghpvc/?username=Mohit-Jain-God&label=Profile%20views&color=0d8563&style=flat-square)
+
 </div>
 
 ## Flagship projects
@@ -55,9 +57,15 @@ A data-driven football scouting platform for finding tactically similar players 
 
 **Also built:** [AI IDE Token Tracker](https://github.com/Mohit-Jain-God/AI_IDE_Token_traker) — local quota-monitoring dashboard and developer tooling.
 
-## My engineering mindset
+## About me
 
-I am a curious MCA student with a BSc in Computer Science. I enjoy connecting ideas across software engineering, applied mathematics, football analytics, science, and environmental sustainability.
+I'm Mohit, an MCA student with a BSc in Computer Science. I'm interested in building useful software, understanding complex systems, and applying data and AI to real-world problems.
+
+- **Currently building:** RiderSync, a real-time group ride coordination MVP, and Football AI Scouting, a data-driven recruitment system.
+- **Currently learning:** agentic AI, RAG, tool calling, MCP and AI/data engineering.
+- **Interested in:** sustainable computing, clean energy, environmental conservation, applied mathematics and innovation.
+
+### My engineering mindset
 
 - **Build for real problems:** distributed systems, useful AI applications and data-driven decisions.
 - **Understand the internals:** why an architecture works, where bottlenecks happen, and how to improve it.
@@ -117,11 +125,28 @@ I'm actively learning how to build agentic systems that reason, retrieve context
 
 *These are my current learning and exploration areas, not a claim of mastery of every framework.*
 
+## GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/Mohit-Jain-God?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Jain-God&theme=github_dark" alt="GitHub contribution summary" width="98%" /></a>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mohit-Jain-God&theme=github_dark" alt="GitHub activity statistics" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mohit-Jain-God&theme=github_dark" alt="Programming languages across repositories" width="48%" />
+
+<sub>Public activity snapshots; language distribution reflects repository code, not proficiency.</sub>
+
+</div>
+
+## Milestones
+
+- **MCA CET 2025:** rank 359
+- **200+ DSA problems** practiced
+- **Hackathon participant** — hands-on product exploration and rapid prototyping
+
 ## Beyond the keyboard
 
 Football · Science documentaries · Philosophy · Environmental conservation · Sustainable engineering · Innovation
-
-**MCA CET 2025 rank 359** · **200+ DSA problems practiced** · Hackathon participant
 
 ---
 
