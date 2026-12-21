@@ -47,9 +47,11 @@ A data-driven football scouting platform for finding tactically similar players 
 
 `Python` `Pandas` `scikit-learn` `KNN` `Streamlit`
 
+[![Launch live demo](https://img.shields.io/badge/Launch_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://football-ai-scouting-system.streamlit.app/)
+
 **[Explore source code and documentation →](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)**
 
-<sub>Public repository with technical documentation.</sub>
+<sub>Interactive Streamlit demo · Public source code and technical documentation</sub>
 
 </td>
 </tr>
