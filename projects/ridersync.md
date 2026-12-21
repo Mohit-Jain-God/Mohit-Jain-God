@@ -6,7 +6,9 @@
 
 RiderSync addresses a familiar problem for riders traveling together: keeping track of the group, staying on the same route, and communicating when someone needs help.
 
-> This public case study summarizes my project. The source code is currently private pending a security review. The visual above is an illustration, not an app screenshot.
+[**Explore the Rider-Sync repository →**](https://github.com/Mohit-Jain-God/Rider-Sync)
+
+> The visual above is a project illustration, not an app screenshot.
 
 ## What the system does
 
@@ -49,6 +51,6 @@ React Native, Expo, Java, Spring Boot, Spring WebSocket/STOMP, Spring Security, 
 
 ## Project status
 
-An evolving prototype; production readiness, performance at larger scale and end-to-end emergency reliability require further validation. The source is not publicly available yet.
+An evolving prototype; production readiness, performance at larger scale and end-to-end emergency reliability require further validation. See the [source repository](https://github.com/Mohit-Jain-God/Rider-Sync) for implementation, local setup and security limitations.
 
 [Back to my developer profile](../README.md) · [Connect on LinkedIn](https://linkedin.com/in/mohit-jain-5b7194281)
