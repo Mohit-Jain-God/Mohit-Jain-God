@@ -1,21 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Mohit Prakash Jain</title><desc id="desc">AI engineering, data analytics and backend development</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111e"/><stop offset="1" stop-color="#18253d"/></linearGradient>
-<linearGradient id="glow"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#456079" stroke-opacity=".16"/></pattern>
-</defs>
-<rect width="1200" height="320" rx="22" fill="url(#bg)"/><rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-<circle cx="1053" cy="146" r="105" fill="#15293e" stroke="#435e78"/><circle cx="1053" cy="146" r="78" fill="none" stroke="#5962a6" stroke-dasharray="4 9"/>
-<path d="M1053 40 1145 93 1145 199 1053 252 961 199 961 93Z" stroke="url(#glow)" fill="none" stroke-width="2"/>
-<path d="M961 93 1053 146 1145 93M1053 146V252M961 199 1053 146 1145 199" stroke="#8aa7cd" stroke-opacity=".6" fill="none"/>
-<g fill="#7dd3fc"><circle cx="1053" cy="40" r="5"/><circle cx="1145" cy="93" r="5"/><circle cx="1145" cy="199" r="5"/><circle cx="1053" cy="252" r="5"/><circle cx="961" cy="199" r="5"/><circle cx="961" cy="93" r="5"/></g>
-<circle cx="1053" cy="146" r="39" fill="#131e30" stroke="#7dd3fc" stroke-width="2"/>
-<text x="1053" y="158" text-anchor="middle" fill="#e8f0ff" font-family="monospace" font-size="32" font-weight="700">MJ</text>
-<rect x="62" y="50" width="70" height="5" rx="2.5" fill="url(#glow)"/>
-<text x="62" y="98" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="4">DEVELOPER PORTFOLIO</text>
-<text x="60" y="172" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="60" font-weight="bold">Mohit Prakash Jain</text>
-<text x="62" y="216" fill="#bacce6" font-family="Arial,sans-serif" font-size="26">AI Engineering · Data Analytics · Backend Development</text>
-<text x="62" y="270" fill="#9bd9f8" font-family="Arial,sans-serif" font-size="19">MCA @ VESIT  |  Mumbai, India</text>
-<rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#314963"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Mohit Prakash Jain — engineering portfolio</title><desc id="desc">Terminal-inspired header showing AI, backend systems, data and sustainability.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#173434" stroke-opacity=".65"/></pattern><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071414"/><stop offset="1" stop-color="#0b1d25"/></linearGradient><linearGradient id="line"><stop stop-color="#59efb8"/><stop offset="1" stop-color="#58caff"/></linearGradient></defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/><rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+<rect x="16" y="16" width="1168" height="308" rx="17" fill="none" stroke="#345e5f"/>
+<path d="M16 60H1184" stroke="#345e5f"/><g><circle cx="43" cy="39" r="6" fill="#f77a7a"/><circle cx="64" cy="39" r="6" fill="#ffd76b"/><circle cx="85" cy="39" r="6" fill="#57e6a8"/></g><text x="111" y="45" font-family="monospace" font-size="18" fill="#a4bdbb">mohit@portfolio:~</text>
+<text x="52" y="104" fill="#59efb8" font-family="monospace" font-size="22">$ whoami</text>
+<text x="49" y="178" fill="#edfdf5" font-family="Arial,sans-serif" font-size="60" font-weight="700">Mohit Prakash Jain</text>
+<text x="52" y="217" fill="#93b9c3" font-family="monospace" font-size="23">AI + data + real-time systems</text>
+<text x="52" y="262" fill="#8ff5c8" font-family="monospace" font-size="17">MCA @ VESIT  /  Mumbai  /  Curious by nature</text>
+<path d="M52 290H750" stroke="url(#line)" stroke-width="2"/>
+<rect x="800" y="92" width="345" height="208" rx="13" fill="#0b2227" stroke="#336465"/>
+<text x="826" y="121" fill="#72eebc" font-family="monospace" font-size="14">SYSTEM INTERESTS</text>
+<path d="M826 137H1122" stroke="#355a60"/>
+<g font-family="monospace" font-size="19" fill="#d4f5ed"><text x="826" y="167">[01] Agentic AI</text><text x="826" y="202">[02] Event-driven systems</text><text x="826" y="237">[03] Applied ML &amp; data</text><text x="826" y="272">[04] Sustainable tech</text></g>
+<g fill="#59efb8"><circle cx="1120" cy="161" r="4"/><circle cx="1120" cy="197" r="4"/><circle cx="1120" cy="231" r="4"/><circle cx="1120" cy="266" r="4"/></g>
 </svg>

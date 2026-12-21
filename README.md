@@ -1,69 +1,134 @@
--rw-r--r-- 1 agent agent 3225 Dec 21 16:26 /mnt/data/README.md
--rw-r--r-- 1 agent agent 4683 Dec 21 16:26 /mnt/data/football-scouting-README.md
 <div align="center">
 
-![Mohit Prakash Jain — AI engineering, data analytics and backend development](assets/profile-banner.svg)
+![Mohit Prakash Jain — AI, data, real-time systems and sustainable technology](assets/profile-banner.svg)
 
-**Building practical AI applications and data-driven software.**
+**I like figuring out how things work — then building something that makes them work better.**
 
-MCA student at VESIT, Mumbai | Open to internships and full-time opportunities
+[![Explore my projects](https://img.shields.io/badge/Explore_my_projects-0d8563?style=for-the-badge&logo=github&logoColor=white)](#flagship-projects)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohit-jain-5b7194281)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1e293b?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/mohitprakashchandjain/)
 
-![Open to opportunities](https://img.shields.io/badge/Open_to-Internships_%26_Full_Time-16844A?style=for-the-badge)
-[![Projects](https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge)](https://github.com/Mohit-Jain-God?tab=repositories)
+**MCA @ VESIT (2025–27) · Mumbai, India · Open to internships and full-time roles**
 
 </div>
 
----
+## Flagship projects
 
-## About me
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I am a Master of Computer Applications student at Vivekanand Education Society's Institute of Technology (VESIT), Mumbai. I enjoy building practical AI applications, exploring data, and developing backend systems that solve real-world problems.
+<a href="projects/ridersync.md"><img src="assets/ridersync.svg" alt="RiderSync — real-time group ride coordination" width="100%"></a>
 
-- **AI:** Exploring LLM engineering, retrieval-augmented generation (RAG), and agentic systems.
-- **Data:** Working with SQL, Python, and data analytics.
-- **Backend:** Building REST APIs and working with the Java and Spring ecosystem.
+### [RiderSync — Real-time ride coordination](projects/ridersync.md)
 
-## Featured projects
+A shared navigation and safety system for motorcycle groups, with live rider locations, event-driven safety alerts, smooth map interpolation and background telemetry.
 
-| Project | Description | Technology |
-| --- | --- | --- |
-| [Football AI Scouting System](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System) | Tactical player and team similarity, season-aware recruitment shortlists, and interpretable clustering using eight seasons of data | Python, pandas, scikit-learn, Streamlit |
-| [AI IDE Token Tracker](https://github.com/Mohit-Jain-God/AI_IDE_Token_traker) | Local dashboard for monitoring AI model quota and account usage | TypeScript, React, Node.js |
+**What I engineered:** STOMP WebSocket broadcasts, Redis deduplication, GPS filtering, route coordination, and SOS alerts.
 
-## Technical skills
+`React Native` `Spring Boot` `PostgreSQL` `Redis` `Mapbox`
+
+**[Explore the engineering case study →](projects/ridersync.md)**
+
+<sub>Public case study; source repository currently private.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img src="assets/football-scouting.svg" alt="Football AI Scouting Engine — machine learning and data analytics" width="100%"></a>
+
+### [Football AI Scouting Engine](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)
+
+A data-driven football scouting platform for finding tactically similar players and teams across five European leagues and eight seasons.
+
+**What I engineered:** per-90 feature engineering, similarity search, season-aware shortlists, tactical clustering and interpretable recruitment insights.
+
+`Python` `Pandas` `scikit-learn` `KNN` `Streamlit`
+
+**[Explore source code and documentation →](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)**
+
+<sub>Public repository with technical documentation.</sub>
+
+</td>
+</tr>
+</table>
+
+**Also built:** [AI IDE Token Tracker](https://github.com/Mohit-Jain-God/AI_IDE_Token_traker) — local quota-monitoring dashboard and developer tooling.
+
+## My engineering mindset
+
+I am a curious MCA student with a BSc in Computer Science. I enjoy connecting ideas across software engineering, applied mathematics, football analytics, science, and environmental sustainability.
+
+- **Build for real problems:** distributed systems, useful AI applications and data-driven decisions.
+- **Understand the internals:** why an architecture works, where bottlenecks happen, and how to improve it.
+- **Experiment and innovate:** explore unfamiliar problems, prototype, test and iterate.
+- **Care about impact:** green computing, energy-efficient software, climate technology, sustainable mobility and responsible AI.
+
+## Technical stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-326690?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**Backend & data**
+**Backend, databases & real-time systems**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket%20%2F%20STOMP-0891B2?style=flat-square)
 
-**AI & data engineering — current learning focus**
+**Frontend, geospatial & data**
 
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square)
-![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-0F766E?style=flat-square)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-111827?style=flat-square&logo=expo&logoColor=white)
+![Mapbox](https://img.shields.io/badge/Mapbox-1E293B?style=flat-square&logo=mapbox&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 **Developer tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+## Currently exploring: Agentic AI ecosystem
+
+I'm actively learning how to build agentic systems that reason, retrieve context, use tools, execute workflows and evaluate their own outputs.
+
+| Area | Learning roadmap |
+| --- | --- |
+| Agent frameworks | LangChain, LangGraph, CrewAI, AutoGen, OpenAI Agents SDK, Google ADK, PydanticAI |
+| LLM application development | Tool calling, structured outputs, prompt engineering, multimodal AI, model APIs, Ollama |
+| Retrieval & knowledge | RAG, LlamaIndex, Haystack, embeddings, reranking, hybrid search, knowledge graphs |
+| Agent connectivity | Model Context Protocol (MCP), A2A, custom tools, REST and event-driven integrations |
+| Vector search | FAISS, Chroma, Qdrant, Pinecone, pgvector |
+| Evaluation & observability | LangSmith, RAGAS, DeepEval, OpenTelemetry, guardrails, human-in-the-loop |
+| AI + data engineering | Apache Spark, PySpark, Databricks, Kafka, data pipelines and analytics |
+
+*These are my current learning and exploration areas, not a claim of mastery of every framework.*
+
+## Beyond the keyboard
+
+Football · Science documentaries · Philosophy · Environmental conservation · Sustainable engineering · Innovation
+
+**MCA CET 2025 rank 359** · **200+ DSA problems practiced** · Hackathon participant
 
 ---
 
 <div align="center">
 
-**Explore my work and recent contributions**
+**Let's build useful technology that makes the world a little better.**
 
-[Repositories](https://github.com/Mohit-Jain-God?tab=repositories) · [Contribution activity](https://github.com/Mohit-Jain-God#contribution-activity)
+[LinkedIn](https://linkedin.com/in/mohit-jain-5b7194281) · [LeetCode](https://leetcode.com/u/mohitprakashchandjain/) · [GitHub activity](https://github.com/Mohit-Jain-God#contribution-activity)
 
 </div>
