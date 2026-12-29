@@ -18,37 +18,66 @@
 
 <a href="https://github.com/Mohit-Jain-God/ClaimDesk-AI"><img align="right" width="29%" src="https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/preview.gif" alt="ClaimDesk AI demo showing a bill check and policy review"></a>
 
-### ClaimDesk AI
+### [ClaimDesk AI](https://github.com/Mohit-Jain-God/ClaimDesk-AI) · Health insurance assistant
 
-Seven agents read scanned hospital bills and cite policy clauses.<br>Conflicting records pause the estimate until the user corrects them.
+I built a seven-agent workflow that reads scanned bills, finds relevant policy clauses and estimates how two plans could split a hospital bill. Conflicting records pause the estimate for review.
 
-`Python` `LangGraph` `FastAPI` `React`
+`Python` `LangGraph` `FastAPI` `React` `SQLite`
 
-[46-second demo ↗](https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/tour.mp4) · [Source](https://github.com/Mohit-Jain-God/ClaimDesk-AI) · [250-case evaluation](https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/FINAL_EVALUATION.md)
+**[View repository →](https://github.com/Mohit-Jain-God/ClaimDesk-AI)** · [46-second demo ↗](https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/tour.mp4) · [Evaluation](https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/FINAL_EVALUATION.md)
+
+<details>
+<summary>How I built it</summary>
+
+**Example** · The hospital asks for ₹15,000. After insurer payments and a deposit, the bill shows ₹10,000 due. ClaimDesk flags the ₹5,000 difference and drafts a question for the billing desk.
+
+**Engineering** · Each policy quote links to its source page. Python calculates amounts in integer paise, and a separate check reconciles the split before the app generates a PDF and audio summary.
+
+**Validation** · In a 250-case synthetic evaluation, the system withheld estimates in all 40 cases with conflicting evidence or multiple unresolved treatments. The prototype uses public policy wording and simulated benefits.
+
+</details>
 
 <br clear="all" />
 
 <a href="https://github.com/Mohit-Jain-God/Rider-Sync"><img align="right" width="29%" src="assets/ridersync.svg" alt="RiderSync group ride coordination"></a>
 
-### RiderSync
+### [RiderSync](https://github.com/Mohit-Jain-God/Rider-Sync) · Live group ride coordination
 
-Riders can follow their group on a shared map and report road hazards.<br>An SOS button shares their location in an emergency.
+Motorcyclists can follow their group on a shared map, report hazards and share an SOS location. Ride leaders can spot riders who fall behind, even as network conditions change.
 
-`React Native` `Spring Boot` `Redis` `Mapbox`
+`React Native` `Spring Boot` `Redis` `PostgreSQL` `Mapbox`
 
-[Source](https://github.com/Mohit-Jain-God/Rider-Sync) · [Architecture](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
+**[View repository →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Architecture](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
+
+<details>
+<summary>How I built it</summary>
+
+**Live tracking** · Spring Boot broadcasts positions over STOMP and WebSockets. The map interpolates rider positions between updates, and each rider can navigate independently.
+
+**Connection recovery** · The mobile client restores subscriptions after reconnecting and uploads queued GPS samples in batches for the correct ride.
+
+</details>
 
 <br clear="all" />
 
 <a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img align="right" width="29%" src="https://raw.githubusercontent.com/Mohit-Jain-God/Football-Ai-Scouting-System/main/docs/screenshots/01-recruitment-board.jpg" alt="Football scouting recruitment board"></a>
 
-### Football AI Scouting Engine
+### [Football AI Scouting Engine](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System) · Player recruitment
 
-Find players with similar styles across five European leagues.<br>Compare eight seasons of per-90 statistics and build a shortlist.
+Scouts can find players with similar playing styles across five European leagues and eight seasons. The dashboard compares players in the same role and helps build a shortlist for each season.
 
-`Python` `Pandas` `scikit-learn` `Streamlit`
+`Python` `pandas` `scikit-learn` `Streamlit`
 
-[Live demo ↗](https://football-ai-scouting-system.streamlit.app/) · [Source](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)
+**[View repository →](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)** · [Live demo ↗](https://football-ai-scouting-system.streamlit.app/)
+
+<details>
+<summary>How I built it</summary>
+
+**Player matching** · I normalized performance metrics per 90 minutes and used cosine nearest-neighbor search within each role to find similar player-seasons.
+
+**Explaining a match** · Side-by-side percentile charts show which metrics the players share and where they differ. K-means clustering groups players by statistical profile for further scouting.
+
+</details>
 
 <br clear="all" />
 
