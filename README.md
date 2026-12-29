@@ -16,70 +16,43 @@
 
 ## Flagship projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/Mohit-Jain-God/ClaimDesk-AI"><img align="right" width="29%" src="https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/preview.gif" alt="ClaimDesk AI demo showing a bill check and policy review"></a>
 
-<a href="https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/DEMO_SCRIPT.md"><img src="https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/preview.gif" alt="ClaimDesk AI checking hospital records, comparing two plans and preparing an officer review" width="100%"></a>
+### ClaimDesk AI
 
-</td>
-<td width="50%" valign="top">
+Seven agents read scanned hospital bills and cite policy clauses.<br>Conflicting records pause the estimate until the user corrects them.
 
-### [ClaimDesk AI — Health insurance assistant](https://github.com/Mohit-Jain-God/ClaimDesk-AI)
+`Python` `LangGraph` `FastAPI` `React`
 
-A hospital asks for ₹15,000 at discharge. The bill, insurer payment and deposit leave ₹10,000 due. ClaimDesk flags the ₹5,000 gap and helps the patient ask for an explanation.
+[46-second demo ↗](https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/tour.mp4) · [Source](https://github.com/Mohit-Jain-God/ClaimDesk-AI) · [250-case evaluation](https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/FINAL_EVALUATION.md)
 
-I built a seven-agent workflow that reads scanned bills, cites policy pages and checks each plan’s contribution in integer paise. Across 250 synthetic cases, it withheld estimates in all 40 cases with conflicting records or unresolved treatments.
+<br clear="all" />
 
-`Python` `FastAPI` `LangGraph` `React` `SQLite`
+<a href="https://github.com/Mohit-Jain-God/Rider-Sync"><img align="right" width="29%" src="assets/ridersync.svg" alt="RiderSync group ride coordination"></a>
 
-**[View source code →](https://github.com/Mohit-Jain-God/ClaimDesk-AI)** · [46-second demo](https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/tour.mp4) · [Evaluation](https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/FINAL_EVALUATION.md)
+### RiderSync
 
-<sub>Independent prototype · Public policy wording · Simulated benefits</sub>
+Riders can follow their group on a shared map and report road hazards.<br>An SOS button shares their location in an emergency.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`React Native` `Spring Boot` `Redis` `Mapbox`
 
-<a href="https://github.com/Mohit-Jain-God/Rider-Sync"><img src="assets/ridersync.svg" alt="RiderSync — real-time group ride coordination" width="100%"></a>
+[Source](https://github.com/Mohit-Jain-God/Rider-Sync) · [Architecture](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
 
-### [RiderSync — Real-time ride coordination](https://github.com/Mohit-Jain-God/Rider-Sync)
+<br clear="all" />
 
-A group-riding MVP for motorcycle riders who lose track of their pack, miss turns or need help on the road. The leader can monitor rider locations and speeds; threshold alerts, manual SOS location sharing and hazard reports help the group coordinate.
+<a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img align="right" width="29%" src="https://raw.githubusercontent.com/Mohit-Jain-God/Football-Ai-Scouting-System/main/docs/screenshots/01-recruitment-board.jpg" alt="Football scouting recruitment board"></a>
 
-**Engineering highlights:** fan-out-first STOMP telemetry, independent rider navigation, Redis-backed downsampling, offline GPS replay and asynchronous safety alerts.
+### Football AI Scouting Engine
 
-`React Native` `Spring Boot` `PostgreSQL` `Redis` `Mapbox`
+Find players with similar styles across five European leagues.<br>Compare eight seasons of per-90 statistics and build a shortlist.
 
-**[View source code →](https://github.com/Mohit-Jain-God/Rider-Sync)** · [Architecture deep dive](https://github.com/Mohit-Jain-God/Rider-Sync/blob/main/docs/ARCHITECTURE.md)
+`Python` `Pandas` `scikit-learn` `Streamlit`
 
-<sub>Group ride coordination · Real-time engineering MVP</sub>
+[Live demo ↗](https://football-ai-scouting-system.streamlit.app/) · [Source](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)
 
-</td>
-<td width="50%" valign="top">
+<br clear="all" />
 
-<a href="https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System"><img src="https://raw.githubusercontent.com/Mohit-Jain-God/Football-Ai-Scouting-System/main/docs/screenshots/01-recruitment-board.jpg" alt="Scoutboard live recruitment dashboard — Barcelona 2023/24 example" width="100%"></a>
-
-### [Football AI Scouting Engine](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)
-
-A data-driven football scouting platform for finding tactically similar players and teams across five European leagues and eight seasons.
-
-**What I engineered:** per-90 feature engineering, similarity search, season-aware shortlists, tactical clustering and interpretable recruitment insights.
-
-`Python` `Pandas` `scikit-learn` `KNN` `Streamlit`
-
-[![Launch live demo](https://img.shields.io/badge/Launch_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://football-ai-scouting-system.streamlit.app/)
-
-**[Explore source code and documentation →](https://github.com/Mohit-Jain-God/Football-Ai-Scouting-System)**
-
-<sub>Interactive Streamlit demo · Public source code and technical documentation</sub>
-
-</td>
-</tr>
-</table>
-
-**Also built:** [AI IDE Token Tracker](https://github.com/Mohit-Jain-God/AI_IDE_Token_traker) — local quota-monitoring dashboard and developer tooling.
+**Also built** · [AI IDE Token Tracker](https://github.com/Mohit-Jain-God/AI_IDE_Token_traker) · A local dashboard for monitoring AI coding quotas.
 
 ## About me
 
