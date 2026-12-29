@@ -20,6 +20,28 @@
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/DEMO_SCRIPT.md"><img src="https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/preview.gif" alt="ClaimDesk AI checking hospital records, comparing two plans and preparing an officer review" width="100%"></a>
+
+</td>
+<td width="50%" valign="top">
+
+### [ClaimDesk AI — Health insurance assistant](https://github.com/Mohit-Jain-God/ClaimDesk-AI)
+
+A hospital asks for ₹15,000 at discharge. The bill, insurer payment and deposit leave ₹10,000 due. ClaimDesk flags the ₹5,000 gap and helps the patient ask for an explanation.
+
+I built a seven-agent workflow that reads scanned bills, cites policy pages and checks each plan’s contribution in integer paise. Across 250 synthetic cases, it withheld estimates in all 40 cases with conflicting records or unresolved treatments.
+
+`Python` `FastAPI` `LangGraph` `React` `SQLite`
+
+**[View source code →](https://github.com/Mohit-Jain-God/ClaimDesk-AI)** · [46-second demo](https://raw.githubusercontent.com/Mohit-Jain-God/ClaimDesk-AI/main/docs/assets/reliability/tour.mp4) · [Evaluation](https://github.com/Mohit-Jain-God/ClaimDesk-AI/blob/main/docs/FINAL_EVALUATION.md)
+
+<sub>Independent prototype · Public policy wording · Simulated benefits</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/Mohit-Jain-God/Rider-Sync"><img src="assets/ridersync.svg" alt="RiderSync — real-time group ride coordination" width="100%"></a>
 
 ### [RiderSync — Real-time ride coordination](https://github.com/Mohit-Jain-God/Rider-Sync)
